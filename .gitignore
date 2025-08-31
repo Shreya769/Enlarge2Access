@@ -1,0 +1,13 @@
+# Virtual env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# OS noise
+.DS_Store
+Thumbs.db
